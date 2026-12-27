@@ -1,8 +1,21 @@
-# React + Vite
+# React Web Application — Frontend Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Academic frontend exercise using React, Material UI, React Router and Vite.
 
-Currently, two official plugins are available:
+## Implemented structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Login route and authentication context.
+- Protected home and contact routes.
+- Navigation and responsive theme based on system light/dark preference.
+- Components, views, models and services in `src/`.
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Additional package scripts: `npm run build`, `npm run lint`, and `npm run preview`. The test script is a placeholder; no implemented test suite is implied.
+
+This is a practice repository, not a production authentication service. Its protected views may depend on the original backend configuration.
